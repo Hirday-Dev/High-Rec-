@@ -779,8 +779,7 @@ class MainActivity : Activity() {
 
         if (count == 0) {
             val emptyView = TextView(this).apply {
-                text = "No recordings yet.
-Videos you record will appear right here with one-tap playback."
+text = "No recordings yet.\nVideos you record will appear right here with one-tap playback."
                 textSize = 14f
                 setTextColor(Color.parseColor("#8B949E"))
                 gravity = Gravity.CENTER
